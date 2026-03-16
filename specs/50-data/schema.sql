@@ -1,0 +1,2 @@
+-- Base schema template
+-- Add tables with explicit constraints and indexes
