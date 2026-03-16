@@ -11,3 +11,11 @@ Spec-first template repository for Agent-first development.
 5. Create first task in `tasks/TASK-001.md`
 
 Then let your agent implement only approved specs.
+
+## Create a New Project from This Template
+
+```bash
+./bootstrap.sh <new-project-name> [target-dir]
+# example
+./bootstrap.sh my-observability-app /Volumes/Workspace/products
+```
